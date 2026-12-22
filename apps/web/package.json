@@ -27,7 +27,7 @@
 		"@sveltejs/vite-plugin-svelte": "^7.3.0",
 		"@tailwindcss/vite": "^4.3.3",
 		"@types/better-sqlite3": "^9.6.0",
-		"@types/node": "^24",
+		"@types/node": "^24.13.3",
 		"bits-ui": "^2.18.1",
 		"clsx": "^2.1.1",
 		"drizzle-kit": "^0.31.10",
