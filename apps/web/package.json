@@ -57,7 +57,7 @@
 	},
 	"dependencies": {
 		"@node-rs/argon2": "^2.2.2",
-		"better-sqlite3": "^13.0.3",
+		"better-sqlite3": "^13.2.0",
 		"drizzle-orm": "^0.45.4",
 		"formsnap": "^2.0.1",
 		"sveltekit-superforms": "^2.30.2",
